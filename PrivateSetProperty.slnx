@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PrivateSetProperty.Demo/PrivateSetProperty.Demo.csproj" />
+    <Project Path="src/PrivateSetProperty.Domain/PrivateSetProperty.Domain.csproj" />
+  </Folder>
+</Solution>
